@@ -295,7 +295,13 @@ const productos = [
         caracteristicas: ["Cámara principal con OIS", "Carga rápida de 33W"],
         ram: "12 GB (6+6 virtual)", almacenamiento: "128 GB", pantalla: "AMOLED 120Hz", bateria: "5000 mAh"
     },
-    
+    {
+        id: 163 , nombre: "Honor x5d", categoria: "celulares", precio: ,
+        imagen: "https://www.honor.com/content/dam/honor/common/products/smartphone/honor-x5d/assets/share-x5d.jpg",
+        descripcion: "teléfono de gama de entrada enfocado en la autonomía y el uso diario",
+        caracteristicas: [""],
+        ram: "4 GB", almacenamiento: "64 GB, 128 GB o 256 GB", pantalla: "LCD de 6,74", bateria: "5,260 mAh"
+    },
 
     // --- LAPTOPS ---
     {
