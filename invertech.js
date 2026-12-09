@@ -302,7 +302,13 @@ const productos = [
         caracteristicas: ["El HONOR X5d es un teléfono de gama de entrada enfocado en batería y pantalla grande, con procesador MediaTek Helio G81, pantalla de 6.74 pulgadas a 90 Hz y batería de 5,260 mAh"],
         ram: "4 GB", almacenamiento: "64 GB, 128 GB o 256 GB", pantalla: "LCD de 6,74", bateria: "5,260 mAh"
     },
-
+    {
+        id: 164 , nombre: "OUKITEL p2 plus", categoria: "celulares", precio: 15000 ,
+        imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT94VH0fzctpJCYFjFOuHp_A5KyioVpeDEl3u-jbt5b1g&s=10",
+        descripcion: "Telefono pensado para ser eficiente en actividades cotidianas como el estudio o navegacion rapida",
+        caracteristicas: [""],
+        ram: "12 GB", almacenamiento: "256 GB", pantalla: "Principal AMOLED de 6,7"", bateria: "5.000 mAh con carga rapida"
+    },
     // --- LAPTOPS ---
     {
         id: 4, nombre: "Laptop DELL i7", categoria: "laptops", precio: 12000,
