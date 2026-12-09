@@ -307,7 +307,7 @@ const productos = [
         imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT94VH0fzctpJCYFjFOuHp_A5KyioVpeDEl3u-jbt5b1g&s=10",
         descripcion: "Telefono pensado para ser eficiente en actividades cotidianas como el estudio o navegacion rapida",
         caracteristicas: ["Telefono pensado para ser eficiente en actividades cotidianas como el estudio o navegacion rapida"],
-        ram: "12 GB", almacenamiento: "256 GB", pantalla: "Principal AMOLED de 6,7"", bateria: "5.000 mAh con carga rapida"
+        ram: "12 GB", almacenamiento: "256 GB", pantalla: "Principal AMOLED de 6,7", bateria: "5.000 mAh con carga rapida"
     },
     // --- LAPTOPS ---
     {
