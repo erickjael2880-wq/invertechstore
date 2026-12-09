@@ -296,10 +296,10 @@ const productos = [
         ram: "12 GB (6+6 virtual)", almacenamiento: "128 GB", pantalla: "AMOLED 120Hz", bateria: "5000 mAh"
     },
     {
-        id: 163 , nombre: "Honor x5d", categoria: "celulares", precio: ,
+        id: 163 , nombre: "Honor x5d", categoria: "celulares", precio: 7000,
         imagen: "https://www.honor.com/content/dam/honor/common/products/smartphone/honor-x5d/assets/share-x5d.jpg",
         descripcion: "teléfono de gama de entrada enfocado en la autonomía y el uso diario",
-        caracteristicas: [""],
+        caracteristicas: ["El HONOR X5d es un teléfono de gama de entrada enfocado en batería y pantalla grande, con procesador MediaTek Helio G81, pantalla de 6.74 pulgadas a 90 Hz y batería de 5,260 mAh"],
         ram: "4 GB", almacenamiento: "64 GB, 128 GB o 256 GB", pantalla: "LCD de 6,74", bateria: "5,260 mAh"
     },
 
