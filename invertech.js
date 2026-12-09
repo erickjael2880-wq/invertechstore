@@ -352,7 +352,7 @@ const productos = [
         ram:"4 GB o 8 GB DDR4",almacenamiento:"64 GB eMMC o SSD M.2 de hasta 256 GB",pantalla:"11.6 pulgadas HD (1366 × 768) con opción táctil. Incluye bisagra giratoria de 360° en su versión 2 en 1.",bateria:"42 Wh de 3 celdas (integrada). En buen estado rinde entre 6 y 10 horas de uso ligero."
     },       
 {
-        id: 165, nombre: "Laptop Dell latitude 3310", categoria: "laptos", precio: 13000 ,
+        id: 165, nombre: "Laptop Dell latitude 3310", categoria: "laptops", precio: 13000 ,
         imagen: "https://m.media-amazon.com/images/I/812lkNzjsfL.jpg",
         descripcion: "pensada para estudio, oficina y uso diario",
         caracteristicas: ["pensada para estudio, oficina y uso diario"],
