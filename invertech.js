@@ -554,7 +554,7 @@ const productos = [
         ram: "8 GB", almacenamiento: "256 GB", pantalla: "IPS 11 pulgadas 144Hz", bateria: "8840 mAh"
     },
     {
-        id: 155, nombre: "Tablet Sky T8 Elite", categoria: "tablets", precio: 4200,
+        id: 164, nombre: "Tablet Sky T8 Elite", categoria: "tablets", precio: 4200,
         imagen: "https://skydevices.com/wp-content/uploads/2022/08/Elite-T8Plus-memoria.png",
         descripcion: "Tablet compacta de 8 pulgadas ideal para niños, lectura, redes sociales y uso diario básico.",
         caracteristicas: ["Diseño portátil y ligero", "Conectividad Wi-Fi y Bluetooth", "Cámara dual"],
@@ -674,7 +674,7 @@ const productos = [
         caracteristicas: ["Diseño plegable", "Carga inalámbrica simultánea", "Organizador de escritorio"]
     },
     {
-        id: 117, nombre: "Estación de Carga 3 en 1", categoria: "cargadores", precio: 1500,
+        id: 165, nombre: "Estación de Carga 3 en 1", categoria: "cargadores", precio: 1500,
         imagen: "https://m.media-amazon.com/images/I/61QVX3GteVL.jpg",
         descripcion: "Soporte para cargar teléfono, reloj inteligente y audífonos al mismo tiempo.",
         caracteristicas: ["Organiza y carga tres dispositivos a la vez.", "Almohadilla de carga inalámbrica de carga rápida.", "Alimentado por cable tipo C, incluido.","Cargos tanto en posición vertical como horizontal."]
